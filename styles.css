@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body {
+    background-color: #618f6c;
+}
+
+header {
+    background-color: #309648;
+    display: flex;
+    gap: 10px;
+    padding:10px;
+}
+
+.container {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #51aa66;
+    width: 350px;
+    height: 580px;
+    border-radius: 8px;
+    vertical-align: top;
+}
+
+.turtle-image {
+    margin: 10px 10px 0 10px;
+    border-radius: 8px;
+}
+
+.turtle-name, 
+.turtle-price {
+    
+    text-align: center;
+}
+
+.turtle-description {
+   margin: 0px 10px;
+    text-align: justify;
+}
+
+.turtle-price{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+
+
